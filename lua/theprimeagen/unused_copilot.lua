@@ -1,4 +1,9 @@
 --[[
+
+@router.get("/users")
+async def users():
+outer.get("/users")
+async def users():
 return {
 	"copilotlsp-nvim/copilot-lsp",
 	init = function()
